@@ -1,0 +1,530 @@
+.navbar.col-blue {
+  margin-top: -20px;
+  padding-left: 40px;
+  padding-right: 30px;
+  background-color: #002395;
+}
+.navbar1.col-blue {
+  margin-top: -20px;
+  background-color: #002395;
+}
+.navbar-item.logo {
+  margin-top: -10px;
+  margin-bottom: -40px;
+  margin-left: 40px;
+  height: 100px;
+  background: url(./images/logo.png) no-repeat center center;
+  background-size: cover;
+  width: 85px;
+  z-index: 100;
+}
+
+.navbar-item.wbg {
+  height: 55px;
+  background:white no-repeat center center;
+  background-size: cover;
+  width: 88px;
+  z-index: 0;
+  margin-left: -86px;
+}
+
+.hero.is-medium.bg-flag {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.727),rgba(0, 0, 0, 0.7)) , url(./images/zastava.jpg);
+  background-size: cover;
+}
+.hero.is-hidden-tablet.is-fullheight {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.727),rgba(0, 0, 0, 0.7)) , url(./images/zastava.jpg);
+  background-size: cover;
+}
+.title-flag {
+  font-family: Montserrat;
+font-style: normal;
+font-weight: 500;
+font-size: 45px;
+line-height: 55px;
+color: #FFFFFF;
+}
+.title-flag1 {
+  font-family: Montserrat;
+font-style: normal;
+font-weight: 500;
+font-size: 35px;
+line-height: 42px;
+color: #FFFFFF;
+text-align: center;
+}
+.box.y-box {
+  position: absolute;
+  height: 270px;
+  width: 270px;
+  background-color: #FECB03;
+  margin-left: 5%;
+
+}
+.box.b-box {
+  position: absolute;
+  height: 220px;
+  width: 270px;
+  background-color: #002D95;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+  margin-left: -20%;
+}
+.box.yellow-mobile {
+    background-color: #FECB03;
+}
+.box.blue-mobile {
+    background-color: #002D95;
+    margin-left: -40px;
+    margin-right: -40px;
+}
+.hero.is-small {
+  background-color: #FECB03;
+}
+.counter-numbers {
+  font-family: Montserrat;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 90px;
+  line-height: 95px;
+  text-align: center;
+  color: #FFFFFF;
+}
+.counter-text {
+  font-family: Montserrat;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 32px;
+  text-align: center;
+  color: #FFFFFF;
+}
+.container-bg {
+  background-color: #f1f1f1;
+  background-size: cover;
+  height: 100%;
+  width: 100%;
+}
+p.bosnia-vertical {
+background-color: linear-gradient(180deg, rgba(0, 45, 149, 0.2) 0%, rgba(254, 203, 3, 0.2) 100%);
+  font-family: Source Sans Pro;
+font-style: normal;
+font-weight: 600;
+font-size: 170px;
+line-height: 251px;
+writing-mode: tb-rl;
+ transform: rotate(-180deg);
+}
+.columns.margin-minus-left{
+  margin-left: -110px;
+}
+.podrska {
+  font-family: Montserrat;
+font-style: normal;
+font-weight: normal;
+font-size: 48px;
+line-height: 46px;
+text-align: center;
+color: #000000;
+text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+.shadow {
+  filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+border-radius: 0px 5px 5px 0px;
+
+}
+.input {
+  border-radius: 0px;
+  margin-top: -5px;
+}
+.label {
+  text-decoration: underline;
+  text-decoration-color: #FECB03;
+}
+.hr {
+  border: 2px solid #FECB03;
+  width: 100%;
+  margin-top: -20px;
+}
+.hr1 {
+  border: 2px solid #FECB03;
+  width: 28%;
+  margin-top: -10px;
+  margin-left: -15px;
+}
+.yellow-border {
+  border-left: 3px solid #FECB03;
+}
+.recenice {
+font-family: Montserrat;
+font-style: normal;
+font-weight: 500;
+font-size: 30px;
+line-height: 34px;
+text-align: left;
+color: #000000;
+}
+.vertical-center {
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+
+}
+.color-yellow {
+  background-color:#FECB03;
+}
+.button.color-yellow.mt-6{
+  background-color: #FECB03;
+}
+
+.columns-text {
+  margin-top: 10%;
+  margin-bottom: 10%;
+}
+.copyright.has-text-centered {
+  background-color: #002D95;
+  bottom: 0px;
+  left: 0px;
+  right: 0px;
+  margin-bottom: 0px;
+  color: white;
+}
+.footer-text {
+  font-family: Montserrat;
+font-style: normal;
+font-weight: 500;
+font-size: 22px;
+line-height: 27px;
+text-align: center;
+
+color: #000000;
+}
+.title-vertical {
+background: -webkit-linear-gradient(180deg, rgba(0, 45, 149, 0.2) 0%, rgba(254, 203, 3, 0.2) 100%);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+  font-family: Source Sans Pro;
+ font-size:170px;
+line-height: 200px;
+writing-mode: tb-rl;
+ transform: rotate(-180deg);
+  display: inline-block !important;
+  float: right;
+  letter-spacing: px;
+}
+.image-anketa {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.727),rgba(0, 0, 0, 0.7)) , url(./images/planine.jpg);
+  background-size: cover;
+  height: auto;
+  width: 100%;
+}
+.image-podrska {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.727),rgba(0, 0, 0, 0.7)) , url(./images/planine.jpg);
+  background-size: cover;
+  height: auto;
+  width: 100%;
+}
+.ucestvuj {
+  font-family: Montserrat;
+font-style: normal;
+font-weight: normal;
+font-size: 60px;
+line-height: 65px;
+text-align: center;
+color: #FFFFFF;
+margin-top: 50%;
+-ms-transform: translateY(-50%);
+transform: translateY(-50%);
+}
+a.navbar-burger {
+  color: white;
+}
+div.slider-container {
+  display: flex;
+flex-wrap: nowrap;
+flex-direction: row;
+overflow: hidden;
+-webkit-transform: translate3d(0,0,0);
+transform: translate3d(0,0,0);
+min-height: 70%;
+}
+div.slider-navigation-previous {
+display: flex;
+justify-content: center;
+align-items: center;
+position: absolute;
+width: 42px;
+height: 42px;
+background: rgba(19, 87, 125, 1) center center no-repeat;<!-- BOJA SLIDERA LIJEVOG-->
+background-size: 20px 20px;
+border-radius: 5px;
+box-shadow: 0 2px 5px #3232321a;
+top: 35%;
+margin-top:;
+left: 20px;
+cursor: pointer;
+transition: opacity .3s,-webkit-transform .3s;
+transition: transform .3s,opacity .3s;
+transition: transform .3s,opacity .3s,-webkit-transform .3s;
+}
+polyline {
+  fill: white;
+    stroke-width: 0.5em;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+div.slider-navigation-next {
+  display: flex;
+justify-content: center;
+align-items: center;
+position: absolute;
+width: 42px;
+height: 42px;
+background: rgba(19, 87, 125, 1) center center no-repeat;<!-- BOJA SLIDERA DESNOG-->
+background-size: 20px 20px;
+border-radius: 5px;
+top: 35%;
+margin-top:;
+right: 20px;
+cursor: pointer;
+transition: opacity .3s,-webkit-transform .3s;
+transition: transform .3s,opacity .3s;
+transition: transform .3s,opacity .3s,-webkit-transform .3s;
+}
+
+
+
+
+
+
+
+
+
+
+.divider {
+  padding:0;
+  margin-top:0;
+  margin-bottom: 0;
+  margin-left: 2%;
+  margin-right: 2%;
+  border: 1px solid black;
+}
+.bg {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.527),rgba(0, 0, 0, 0.5)) , url(./images/background-blog.jpg);
+  background-repeat: no-repeat;
+  height: 50%;
+  width: 100%;
+}
+@media screen and (max-width: 500px) {
+  .bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.527),rgba(0, 0, 0, 0.5)) , url(./images/background-blog.jpg);
+    background-repeat: no-repeat;
+    height: 65%;
+    width: 100%;
+  }
+}
+.bg-home {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.727),rgba(0, 0, 0, 0.7)) , url(./images/zastava.jpg);
+  background-repeat: no-repeat;
+  height: 50%;
+  width: 100%;
+}
+@media screen and (max-width: 500px) {
+  .bg-home {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.727),rgba(0, 0, 0, 0.7)) , url(./images/zastava.jpg);
+    background-repeat: no-repeat;
+    height: 60%;
+    width: 100%;
+  }
+}
+
+.float-down{
+  position: absolute;
+    border: solid;
+     bottom: 0;
+}
+.font-52 {
+font-family: Montserrat;
+font-style: normal;
+font-weight: normal;
+font-size:52px;
+line-height: 61px;
+}
+@media screen and (max-width: 500px) {
+  .font-52 {
+    font-family: Montserrat;
+    font-style: normal;
+    font-weight: normal;
+    font-size:42px;
+    line-height: 51px;
+  }
+}
+
+.font-20 {
+  font-family: Montserrat;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 24px;
+
+  color: #000000;
+}
+.font-25 {
+  font-family: Montserrat;
+font-style: normal;
+font-weight: bold;
+font-size: 25px;
+line-height: 30px;
+color: #000000;
+}
+.font-24 {
+  font-family: Montserrat;
+font-style: normal;
+font-weight: bold;
+font-size: 19px;
+line-height: 30px;
+color: #fff;
+}
+.font-22 {
+  font-family: Montserrat;
+font-style: normal;
+font-weight: bold;
+font-size: 22px;
+line-height: 35px;
+color: #000000;
+}
+.font-25n {
+  font-family: Montserrat;
+font-style: normal;
+font-weight: normal;
+font-size: 25px;
+line-height: 30px;
+}
+@media screen and (max-width: 500px) {
+  .font-25n {
+    font-family: Montserrat;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 22px;
+  line-height: 25px;
+  }
+}
+.font-55 {
+  font-family: Montserrat;
+font-style: normal;
+font-weight: normal;
+font-size: 55px;
+line-height: 65px;
+color: #fff;
+text-align: center;
+}
+.font-90 {
+  font-family: Montserrat;
+font-style: normal;
+font-weight: normal;
+font-size: 130px;
+line-height: 150px;
+color: #fff;
+text-align: center;
+}
+
+
+
+
+.image img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+}
+.columns.is-vcentered {
+  -webkit-box-align: center;
+     -ms-flex-align: center;
+        align-items: center;
+}
+
+
+.pocetna-slika {
+  background-image: url('./images/planine.jpg');
+  background-repeat: no-repeat;
+  height: 100%;
+  width: 100%;
+  border-top: 1px solid black;
+}
+.bg-upitnik {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.727),rgba(0, 0, 0, 0.7)) , url(./images/zastava.jpg);
+  background-repeat: no-repeat;
+  height: 100%;
+  width: 100%;
+}
+
+
+
+.vertical-center {
+  margin: 0;
+  position: absolute;
+  top: 20%;
+  left:50%;
+  -ms-transform: translateX(-50%);
+  transform: translateX(-50%);
+}
+.vertical-center1 {
+  margin: 0;
+  position: absolute;
+  top: 30%;
+  -ms-transform: translatey(-50%);
+  transform: translatey(-50%);
+}
+
+
+a.navbar-klik:hover{
+  text-decoration: underline;
+  background-color: #f1f1f1;
+}
+
+
+.container1 {
+    height: 500px;
+    width: 800px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.circle {
+    background: rgba(0,0,0,0.5);
+    color: #fff;
+    padding: 40px;
+    border-radius: 50%;
+
+}
+
+.circle span {
+    font-size: 9em;
+    font-weight: 500;
+    text-align: center;
+        font-family: Montserrat;
+}
+@media screen and (max-width: 500px) {
+  .circle span{
+    font-size: 7em;
+    font-weight: 500;
+    text-align: center;
+        font-family: Montserrat;
+  }
+}
+.circle p {
+    font-size: 25px;
+    font-weight: 300;
+    text-align: center;
+        font-family: Montserrat;
+}
+@media screen and (max-width: 500px) {
+  .circle p{
+    font-size: 21px;
+    font-weight: 300;
+    text-align: center;
+        font-family: Montserrat;
+  }
+}}
